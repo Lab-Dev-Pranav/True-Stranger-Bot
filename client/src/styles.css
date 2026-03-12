@@ -1,0 +1,371 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Manrope:wght@400;500;700&display=swap");
+
+:root {
+  color-scheme: light;
+  --bg: #f5efe6;
+  --paper: rgba(255, 251, 245, 0.86);
+  --paper-strong: rgba(255, 248, 239, 0.94);
+  --ink: #20130c;
+  --muted: #5f4d42;
+  --line: rgba(94, 64, 46, 0.15);
+  --accent: #cb5b3e;
+  --accent-soft: #f4cbb4;
+  --forest: #2d5c4d;
+  --forest-soft: #bfd7cd;
+  --clay: #8d4a33;
+  --ink-soft: #232c38;
+  --shadow: 0 24px 60px rgba(57, 33, 20, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "Manrope", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(244, 203, 180, 0.8), transparent 28%),
+    radial-gradient(circle at 85% 12%, rgba(191, 215, 205, 0.9), transparent 24%),
+    linear-gradient(180deg, #f9f2e9 0%, #f1e6d8 100%);
+  color: var(--ink);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.app-shell {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.ambient {
+  position: absolute;
+  inset: auto;
+  border-radius: 999px;
+  filter: blur(12px);
+  opacity: 0.28;
+  pointer-events: none;
+}
+
+.ambient-one {
+  width: 18rem;
+  height: 18rem;
+  top: 5rem;
+  right: -4rem;
+  background: #d17353;
+}
+
+.ambient-two {
+  width: 22rem;
+  height: 22rem;
+  bottom: -7rem;
+  left: -6rem;
+  background: #789d8f;
+}
+
+.page {
+  position: relative;
+  z-index: 1;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+.panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.6fr 0.8fr;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.badge,
+.hero-meta span,
+.eyebrow,
+.panel-header span {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.hero h1,
+.panel h2,
+.panel h3,
+.status-card h3 {
+  margin: 0;
+  font-family: "Fraunces", serif;
+  line-height: 0.95;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 7vw, 5.6rem);
+  max-width: 9ch;
+}
+
+.hero-text {
+  max-width: 48rem;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.hero-meta {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.hero-meta div {
+  padding: 1.1rem 1.2rem;
+  background: var(--paper-strong);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+}
+
+.hero-meta strong {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 1.1rem;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+  margin-top: 1.4rem;
+}
+
+.status-card {
+  padding: 1.2rem;
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.status-card h3 {
+  margin-top: 0.5rem;
+  font-size: 2.35rem;
+}
+
+.status-card p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.tone-sand {
+  background: rgba(255, 250, 243, 0.95);
+}
+
+.tone-clay {
+  background: rgba(248, 225, 214, 0.95);
+}
+
+.tone-forest {
+  background: rgba(225, 239, 233, 0.96);
+}
+
+.tone-ink {
+  background: rgba(227, 232, 238, 0.94);
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.live-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.panel-header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.panel-header h2,
+.panel-header h3 {
+  font-size: 2rem;
+}
+
+.feature-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.feature-card {
+  padding: 1.2rem;
+  border-radius: 22px;
+  background: var(--paper-strong);
+  border: 1px solid var(--line);
+}
+
+.feature-card h3 {
+  font-size: 1.45rem;
+  margin-bottom: 0.8rem;
+}
+
+.feature-card ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.moderation-panel {
+  padding: 1.5rem;
+}
+
+.moderation-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.moderation-stats div {
+  padding: 1rem;
+  border-radius: 20px;
+  background: var(--paper-strong);
+  border: 1px solid var(--line);
+}
+
+.moderation-stats span {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.moderation-stats strong {
+  display: block;
+  margin-top: 0.45rem;
+  font-size: 2rem;
+  font-family: "Fraunces", serif;
+}
+
+.report-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.report-row,
+.activity-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.report-row:first-child,
+.activity-row:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.report-row p,
+.activity-row p,
+.report-row time,
+.activity-row time,
+.empty-state p {
+  color: var(--muted);
+}
+
+.report-row strong,
+.activity-row strong {
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.activity-row p {
+  margin: 0.2rem 0 0;
+}
+
+.activity-row time {
+  min-width: 9rem;
+  text-align: right;
+  font-size: 0.88rem;
+}
+
+.compact-empty {
+  padding: 0;
+}
+
+.empty-state,
+.panel {
+  padding: 1.5rem;
+}
+
+@media (max-width: 1080px) {
+  .metrics-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .live-grid,
+  .content-grid,
+  .hero {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .page {
+    padding: 1rem 0.85rem 3rem;
+  }
+
+  .metrics-grid,
+  .live-grid,
+  .feature-columns,
+  .moderation-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 1.4rem;
+  }
+
+  .panel-header {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 2.9rem;
+  }
+
+  .report-row,
+  .activity-row {
+    flex-direction: column;
+  }
+
+  .activity-row time {
+    min-width: 0;
+    text-align: left;
+  }
+}
